@@ -1,0 +1,101 @@
+customer_id,gender,education_level,employment_status,city,product_category,payment_method,customer_tier,satisfaction_level,credit_score_range,purchase_amount,will_return
+1,Male,Bachelor's Degree,Full-time,Houston,Electronics,Credit Card,Gold,Very Satisfied,Excellent,1250.5,Yes
+2,Female,High School,Part-time,Phoenix,Clothing,Debit Card,Silver,Satisfied,Good,340.25,Yes
+3,Male,Master's Degree,Full-time,Chicago,Electronics,PayPal,Platinum,Very Satisfied,Excellent,2100.75,Yes
+4,Female,PhD,Self-employed,Phoenix,Books,Credit Card,Gold,Neutral,Very Good,85.0,No
+5,Male,High School,Unemployed,Phoenix,Clothing,Cash,Bronze,Dissatisfied,Fair,45.5,No
+6,Female,Bachelor's Degree,Full-time,Los Angeles,Home & Garden,Credit Card,Silver,Satisfied,Good,520.3,Yes
+7,Male,Associate Degree,Part-time,Chicago,Sports,Debit Card,Bronze,Neutral,Good,175.8,No
+8,Female,Master's Degree,Full-time,Chicago,Electronics,Credit Card,Platinum,Very Satisfied,Excellent,1890.0,Yes
+9,Male,High School,Full-time,Chicago,Food & Beverage,Cash,Silver,Satisfied,Fair,68.9,Yes
+10,Female,Bachelor's Degree,Self-employed,Phoenix,Beauty,PayPal,Gold,Very Satisfied,Very Good,425.6,Yes
+11,Male,PhD,Full-time,Houston,Books,Credit Card,Platinum,Satisfied,Excellent,156.75,Yes
+12,Female,High School,Part-time,Chicago,Clothing,Debit Card,Bronze,Dissatisfied,Poor,32.4,No
+13,Male,Associate Degree,Full-time,Phoenix,Sports,Credit Card,Silver,Neutral,Good,285.2,Yes
+14,Female,Master's Degree,Full-time,Los Angeles,Electronics,PayPal,Gold,Very Satisfied,Very Good,1456.9,Yes
+15,Male,Bachelor's Degree,Unemployed,Houston,Home & Garden,Cash,Bronze,Dissatisfied,Fair,95.3,No
+16,Female,High School,Part-time,Los Angeles,Beauty,Debit Card,Silver,Satisfied,Good,198.5,Yes
+17,Male,PhD,Self-employed,Houston,Books,Credit Card,Platinum,Very Satisfied,Excellent,234.8,Yes
+18,Female,Bachelor's Degree,Full-time,Phoenix,Electronics,Credit Card,Gold,Satisfied,Very Good,1678.25,Yes
+19,Male,Associate Degree,Part-time,New York,Food & Beverage,Cash,Bronze,Neutral,Fair,54.7,No
+20,Female,Master's Degree,Full-time,Houston,Clothing,PayPal,Platinum,Very Satisfied,Excellent,567.4,Yes
+21,Male,High School,Full-time,Los Angeles,Sports,Debit Card,Silver,Satisfied,Good,312.6,Yes
+22,Female,Bachelor's Degree,Self-employed,Phoenix,Beauty,Credit Card,Gold,Very Satisfied,Very Good,389.9,Yes
+23,Male,PhD,Full-time,Houston,Books,PayPal,Platinum,Satisfied,Excellent,178.3,Yes
+24,Female,Associate Degree,Part-time,New York,Home & Garden,Debit Card,Bronze,Neutral,Good,267.8,No
+25,Male,Master's Degree,Full-time,New York,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1923.5,Yes
+26,Female,High School,Unemployed,Chicago,Clothing,Cash,Bronze,Dissatisfied,Poor,28.9,No
+27,Male,Bachelor's Degree,Full-time,Chicago,Sports,Credit Card,Silver,Satisfied,Good,445.7,Yes
+28,Female,PhD,Self-employed,Los Angeles,Books,PayPal,Platinum,Very Satisfied,Excellent,201.25,Yes
+29,Male,Associate Degree,Part-time,Houston,Food & Beverage,Debit Card,Bronze,Neutral,Fair,73.4,Yes
+30,Female,Master's Degree,Full-time,Houston,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1534.8,Yes
+31,Male,High School,Full-time,Chicago,Clothing,Cash,Silver,Satisfied,Good,156.3,Yes
+32,Female,Bachelor's Degree,Self-employed,Houston,Beauty,PayPal,Gold,Very Satisfied,Very Good,423.9,Yes
+33,Male,PhD,Full-time,Houston,Books,Credit Card,Platinum,Satisfied,Excellent,189.6,Yes
+34,Female,Associate Degree,Part-time,New York,Home & Garden,Debit Card,Bronze,Dissatisfied,Fair,112.5,No
+35,Male,Master's Degree,Full-time,Chicago,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1789.2,Yes
+36,Female,High School,Unemployed,Phoenix,Clothing,Cash,Bronze,Dissatisfied,Poor,34.75,No
+37,Male,Bachelor's Degree,Full-time,Chicago,Sports,Credit Card,Silver,Satisfied,Good,398.4,Yes
+38,Female,PhD,Self-employed,Phoenix,Books,PayPal,Platinum,Very Satisfied,Excellent,167.85,Yes
+39,Male,Associate Degree,Part-time,New York,Food & Beverage,Debit Card,Bronze,Neutral,Fair,61.2,No
+40,Female,Master's Degree,Full-time,Los Angeles,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1645.9,Yes
+41,Male,High School,Full-time,Houston,Clothing,Cash,Silver,Satisfied,Good,187.6,Yes
+42,Female,Bachelor's Degree,Self-employed,New York,Beauty,PayPal,Gold,Very Satisfied,Very Good,456.3,Yes
+43,Male,PhD,Full-time,Houston,Books,Credit Card,Platinum,Satisfied,Excellent,145.9,Yes
+44,Female,Associate Degree,Part-time,Los Angeles,Home & Garden,Debit Card,Bronze,Neutral,Good,234.7,No
+45,Male,Master's Degree,Full-time,Los Angeles,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1876.4,Yes
+46,Female,High School,Unemployed,New York,Clothing,Cash,Bronze,Dissatisfied,Poor,41.2,No
+47,Male,Bachelor's Degree,Full-time,Los Angeles,Sports,Credit Card,Silver,Satisfied,Good,523.8,Yes
+48,Female,PhD,Self-employed,Phoenix,Books,PayPal,Platinum,Very Satisfied,Excellent,198.45,Yes
+49,Male,Associate Degree,Part-time,Los Angeles,Food & Beverage,Debit Card,Bronze,Neutral,Fair,79.9,Yes
+50,Female,Master's Degree,Full-time,Houston,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1723.6,Yes
+51,Male,High School,Full-time,Houston,Clothing,Cash,Silver,Satisfied,Good,143.5,Yes
+52,Female,Bachelor's Degree,Self-employed,Houston,Beauty,PayPal,Gold,Very Satisfied,Very Good,412.8,Yes
+53,Male,PhD,Full-time,Houston,Books,Credit Card,Platinum,Satisfied,Excellent,176.2,Yes
+54,Female,Associate Degree,Part-time,Phoenix,Home & Garden,Debit Card,Bronze,Dissatisfied,Fair,156.9,No
+55,Male,Master's Degree,Full-time,Chicago,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1598.7,Yes
+56,Female,High School,Unemployed,New York,Clothing,Cash,Bronze,Dissatisfied,Poor,29.6,No
+57,Male,Bachelor's Degree,Full-time,Houston,Sports,Credit Card,Silver,Satisfied,Good,367.4,Yes
+58,Female,PhD,Self-employed,Los Angeles,Books,PayPal,Platinum,Very Satisfied,Excellent,213.9,Yes
+59,Male,Associate Degree,Part-time,Houston,Food & Beverage,Debit Card,Bronze,Neutral,Fair,58.3,No
+60,Female,Master's Degree,Full-time,Los Angeles,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1834.2,Yes
+61,Male,High School,Full-time,Los Angeles,Clothing,Cash,Silver,Satisfied,Good,165.8,Yes
+62,Female,Bachelor's Degree,Self-employed,Houston,Beauty,PayPal,Gold,Very Satisfied,Very Good,478.5,Yes
+63,Male,PhD,Full-time,Phoenix,Books,Credit Card,Platinum,Satisfied,Excellent,192.7,Yes
+64,Female,Associate Degree,Part-time,Los Angeles,Home & Garden,Debit Card,Bronze,Neutral,Good,289.4,No
+65,Male,Master's Degree,Full-time,Los Angeles,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1712.9,Yes
+66,Female,High School,Unemployed,Houston,Clothing,Cash,Bronze,Dissatisfied,Poor,37.8,No
+67,Male,Bachelor's Degree,Full-time,Los Angeles,Sports,Credit Card,Silver,Satisfied,Good,489.2,Yes
+68,Female,PhD,Self-employed,Los Angeles,Books,PayPal,Platinum,Very Satisfied,Excellent,157.4,Yes
+69,Male,Associate Degree,Part-time,Houston,Food & Beverage,Debit Card,Bronze,Neutral,Fair,66.5,Yes
+70,Female,Master's Degree,Full-time,Houston,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1567.8,Yes
+71,Male,High School,Full-time,New York,Clothing,Cash,Silver,Satisfied,Good,178.9,Yes
+72,Female,Bachelor's Degree,Self-employed,Phoenix,Beauty,PayPal,Gold,Very Satisfied,Very Good,445.6,Yes
+73,Male,PhD,Full-time,Phoenix,Books,Credit Card,Platinum,Satisfied,Excellent,203.8,Yes
+74,Female,Associate Degree,Part-time,Los Angeles,Home & Garden,Debit Card,Bronze,Dissatisfied,Fair,198.7,No
+75,Male,Master's Degree,Full-time,Phoenix,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1689.3,Yes
+76,Female,High School,Unemployed,Los Angeles,Clothing,Cash,Bronze,Dissatisfied,Poor,31.4,No
+77,Male,Bachelor's Degree,Full-time,New York,Sports,Credit Card,Silver,Satisfied,Good,412.6,Yes
+78,Female,PhD,Self-employed,Houston,Books,PayPal,Platinum,Very Satisfied,Excellent,184.2,Yes
+79,Male,Associate Degree,Part-time,Houston,Food & Beverage,Debit Card,Bronze,Neutral,Fair,71.8,No
+80,Female,Master's Degree,Full-time,Houston,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1823.5,Yes
+81,Male,High School,Full-time,Phoenix,Clothing,Cash,Silver,Satisfied,Good,192.3,Yes
+82,Female,Bachelor's Degree,Self-employed,New York,Beauty,PayPal,Gold,Very Satisfied,Very Good,467.9,Yes
+83,Male,PhD,Full-time,Phoenix,Books,Credit Card,Platinum,Satisfied,Excellent,171.6,Yes
+84,Female,Associate Degree,Part-time,Phoenix,Home & Garden,Debit Card,Bronze,Neutral,Good,256.8,No
+85,Male,Master's Degree,Full-time,New York,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1745.2,Yes
+86,Female,High School,Unemployed,New York,Clothing,Cash,Bronze,Dissatisfied,Poor,26.9,No
+87,Male,Bachelor's Degree,Full-time,New York,Sports,Credit Card,Silver,Satisfied,Good,378.5,Yes
+88,Female,PhD,Self-employed,New York,Books,PayPal,Platinum,Very Satisfied,Excellent,196.3,Yes
+89,Male,Associate Degree,Part-time,Houston,Food & Beverage,Debit Card,Bronze,Neutral,Fair,63.4,Yes
+90,Female,Master's Degree,Full-time,Chicago,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1612.7,Yes
+91,Male,High School,Full-time,Chicago,Clothing,Cash,Silver,Satisfied,Good,201.6,Yes
+92,Female,Bachelor's Degree,Self-employed,New York,Beauty,PayPal,Gold,Very Satisfied,Very Good,489.2,Yes
+93,Male,PhD,Full-time,Chicago,Books,Credit Card,Platinum,Satisfied,Excellent,167.9,Yes
+94,Female,Associate Degree,Part-time,Chicago,Home & Garden,Debit Card,Bronze,Dissatisfied,Fair,223.5,No
+95,Male,Master's Degree,Full-time,New York,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1789.4,Yes
+96,Female,High School,Unemployed,Chicago,Clothing,Cash,Bronze,Dissatisfied,Poor,33.7,No
+97,Male,Bachelor's Degree,Full-time,Phoenix,Sports,Credit Card,Silver,Satisfied,Good,456.8,Yes
+98,Female,PhD,Self-employed,Los Angeles,Books,PayPal,Platinum,Very Satisfied,Excellent,189.5,Yes
+99,Male,Associate Degree,Part-time,Los Angeles,Food & Beverage,Debit Card,Bronze,Neutral,Fair,68.2,No
+100,Female,Master's Degree,Full-time,New York,Electronics,Credit Card,Gold,Very Satisfied,Very Good,1678.9,Yes
